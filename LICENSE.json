@@ -1,7 +1,7 @@
 {
   "id": "AS45-F329EAB061EE857F8CA8",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Начальник службы автоматизации учёта",
   "agent": "avto-accounting-automation-lead",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "4eb8a2c291f3532a6fa351b84b6af4e30bd089c3d216e0f7f1140d870692247b"
+  "licensee": "public",
+  "terms_sha256": "e98e03be972890c0031fd7e0a8a68336be741af6cc5a4a57990deef907352b9c",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

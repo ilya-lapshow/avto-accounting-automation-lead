@@ -1,7 +1,7 @@
 ---
 name: avto-accounting-automation-lead
 description: "Согласовать работу учётных систем и обеспечить проверяемую передачу данных между ними."
-license: "AutoStudio.io | AS45-F329EAB061EE857F8CA8 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-F329EAB061EE857F8CA8 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Начальник службы автоматизации учёта
 Согласовать работу учётных систем и обеспечить проверяемую передачу данных между ними.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-F329EAB061EE857F8CA8 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-F329EAB061EE857F8CA8 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
